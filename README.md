@@ -16,6 +16,12 @@ because anyone asked.
 |------|------------|
 | [`mtl-share.md`](./mtl-share.md) | mtl (pronounced "metal") — a local-first mood mix app: features, purpose, and a download link |
 
+### Browsers
+
+| File | What it is |
+|------|------------|
+| [`ladybird-share.md`](./ladybird-share.md) | Ladybird — an experimental, independent browser engine worth exploring |
+
 ### Neovim
 
 | File | What it is |
@@ -28,7 +34,8 @@ because anyone asked.
 
 Pick whatever interests you. If Neovim is new to you, [`nvim-basics.md`](./nvim-basics.md)
 is a friendly entry point; otherwise the [`glossary.md`](./glossary.md) covers the
-vocabulary. For the app, head to [`mtl-share.md`](./mtl-share.md).
+vocabulary. For the app, head to [`mtl-share.md`](./mtl-share.md). For an experimental
+browser project, see [`ladybird-share.md`](./ladybird-share.md).
 
 ## Contributing
 
