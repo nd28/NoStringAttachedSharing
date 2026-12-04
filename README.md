@@ -28,6 +28,8 @@ because anyone asked.
 |------|------------|
 | [`hacker-news-share.md`](./hacker-news-share.md) | Articles worth saving and sharing from Hacker News |
 
+https://youtu.be/rF50NzSIpik?si=qdumBxB8PKBQFn_3
+
 ## Where to start
 
 Pick whatever interests you. For the app, head to [`mtl-share.md`](./mtl-share.md).
