@@ -1,0 +1,11 @@
+# Already answered "no" to: would I recommend this to someone who didn't ask?
+#
+# The rule is the pre-commit question, not this file. This is just the list of
+# files you've already said no to, kept so the hook doesn't ask again and so
+# README.md can't quietly start advertising them.
+#
+# One path per line. Lines starting with # are ignored.
+
+glossary.md
+nvim-basics.md
+nvim-video-share.md
