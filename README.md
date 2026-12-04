@@ -22,20 +22,18 @@ because anyone asked.
 |------|------------|
 | [`ladybird-share.md`](./ladybird-share.md) | Ladybird — an experimental, independent browser engine worth exploring |
 
-### Neovim
+### Hacker News
 
 | File | What it is |
 |------|------------|
-| [`nvim-video-share.md`](./nvim-video-share.md) | 🤓 Nerd alert — Why I'm sharing *"Effective Neovim setup for agentic coding towards 2027"* |
-| [`nvim-basics.md`](./nvim-basics.md) | A gentle, zero-jargon introduction to Neovim for absolute beginners |
-| [`glossary.md`](./glossary.md) | Plain-language definitions for the terms that show up in Neovim land |
+| [`hacker-news-share.md`](./hacker-news-share.md) | Articles worth saving and sharing from Hacker News |
 
 ## Where to start
 
-Pick whatever interests you. If Neovim is new to you, [`nvim-basics.md`](./nvim-basics.md)
-is a friendly entry point; otherwise the [`glossary.md`](./glossary.md) covers the
-vocabulary. For the app, head to [`mtl-share.md`](./mtl-share.md). For an experimental
-browser project, see [`ladybird-share.md`](./ladybird-share.md).
+Pick whatever interests you. For the app, head to [`mtl-share.md`](./mtl-share.md).
+For an experimental browser project, see [`ladybird-share.md`](./ladybird-share.md).
+For a thought-provoking article about what it means to be a developer, see
+[`hacker-news-share.md`](./hacker-news-share.md).
 
 ## Contributing
 
